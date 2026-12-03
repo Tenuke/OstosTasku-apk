@@ -1,0 +1,4 @@
+<resources>
+    <string name="keep_note">Säilytä – estä automaattinen poisto</string>
+    <string name="cleanup_archive">Poista vanhat listat arkistosta automaattisesti</string>
+</resources>

@@ -1,0 +1,8 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- A native shopping-bag silhouette for Android's optional themed icon mode. -->
+    <path android:fillColor="#FFFFFF" android:fillType="evenOdd"
+        android:pathData="M29,48 Q26,48 27,53 L32,77 Q33,83 40,83 L68,83 Q75,83 76,77 L81,53 Q82,48 79,48 Z M40,57 L47,57 L47,63 L40,63 Z M40,67 L47,67 L47,73 L40,73 Z M52,58 L68,58 L68,61 L52,61 Z M52,68 L66,68 L66,71 L52,71 Z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M33,46 L30,38 L35,31 L46,28 L50,42 L48,46 Z M51,42 C45,33 50,25 57,29 C62,23 68,29 66,37 L61,46 L57,43 Z M65,44 L70,29 C73,23 81,25 79,32 L74,47 Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFFFFF" android:strokeWidth="3" android:pathData="M43,49 C44,35 64,35 66,49"/>
+</vector>
