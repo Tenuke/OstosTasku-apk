@@ -17,3 +17,5 @@ Koontia 4 ei ole tässä tehtävässä asennettu puhelimeen. Päivityksen tietoj
 Julkinen lähde ei takaa bittitarkasti samanlaista APK:ta: alkuperäinen allekirjoitusavain ei kuulu jakeluun.
 
 Julkisen lähteen erillisessä koontipuussa assembleDebug onnistui. Koontipolkujen siirrettävyys tarkistettiin omalla buildRoot-arvolla. Sovelluksen app/src-tiedostojen Git-sisällöt vastaavat alkuperäistä. Testien käyttämä java.io.tmpdir luodaan ennen testejä.
+
+Erillisen julkisen lähteen lopullinen testiajo läpäisi kaikki 11 testiä (7 tietokantatestiä ja 4 käyttöliittymätestiä). Myös lintDebug valmistui: No issues found. Ensimmäinen yritys pysähtyi puuttuvaan testien väliaikaishakemistoon; julkinen koontimääritys korjattiin luomaan hakemisto. Robolectricin Android-testiriippuvuus kopioitiin alkuperäisestä paikallisesta välimuistista erilliseen testivälimuistiin.
